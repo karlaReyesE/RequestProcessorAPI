@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RequestProcessor.Business/RequestProcessor.Business.csproj" />
+  <Project Path="RequestProcessor.DATA/RequestProcessor.Data.csproj" />
+  <Project Path="RequestProcessor.OBJ/RequestProcessor.Objects.csproj" />
+  <Project Path="RequestProcessor/RequestProcessor.csproj" />
+</Solution>
