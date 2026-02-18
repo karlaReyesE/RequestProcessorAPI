@@ -203,14 +203,14 @@ GO
 
 CREATE PROCEDURE [dbo].[SP_UpdateRequestStatus]
     @Id UNIQUEIDENTIFIER,
-    @Status [nvarchar](50),
+    @StatusName [nvarchar](50),
     @Message NVARCHAR(MAX)
 AS
 BEGIN
     SET NOCOUNT ON;
 
     UPDATE [dbo].[Requests]
-    SET [Status] = (select Id from RequestStatus where [Name] = @Status) , [Message] = @Message
+    SET [Status] = (select Id from RequestStatus where [Name] = @StatusName) , [Message] = @Message
     WHERE [Id] = @Id
 END
 GO
